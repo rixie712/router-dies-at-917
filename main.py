@@ -9,8 +9,9 @@ LINE = "I die at 9:17 every night because you pause every movie to ask, 'Who's t
 
 
 def main() -> None:
+    # Guard: collapse stray whitespace so the confession stays one line.
     line = " ".join(LINE.strip().split())
-    assert "\n" not in line and 1 <= len(line) <= 280, len(line)
+    assert "\n" not in line and 1 <= len(line) <= 280, f"line length {len(line)}"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(line + "\n")
