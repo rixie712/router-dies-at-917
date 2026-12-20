@@ -1,4 +1,4 @@
-"""Wi-Fi router confession entry, first draft after Astra review.
+"""Wi-Fi router confession entry, revised after Astra review.
 
 Astra's 9:17 confession had the petty trigger the brief wanted, so the line kept the exact time and the paused movie, and dropped the quotation marks for a cleaner read.
 """
